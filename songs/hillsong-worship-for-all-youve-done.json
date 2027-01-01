@@ -1,0 +1,662 @@
+{
+ "schemaVersion": 1,
+ "id": "hillsong-worship-for-all-youve-done",
+ "title": "For All You've Done",
+ "artist": "Hillsong Worship",
+ "status": "draft",
+ "bpm": 133,
+ "timeSignature": "4/4",
+ "subdivision": 16,
+ "difficulty": {
+  "groove": 2,
+  "speed": 3,
+  "footwork": 2,
+  "stamina": 3
+ },
+ "tags": [
+  "Worship"
+ ],
+ "patterns": {
+  "riff": {
+   "lanes": {
+    "SN": "----o---o-----o-",
+    "BD": "o-o-------o-o---"
+   }
+  },
+  "rest": {
+   "lanes": {
+    "SN": "----------------"
+   }
+  },
+  "bar4": {
+   "lanes": {
+    "SN": "------o-----o---",
+    "BD": "------------o---"
+   }
+  },
+  "half": {
+   "lanes": {
+    "SN": "------o-----o---",
+    "BD": "o---------------"
+   }
+  },
+  "bar8": {
+   "lanes": {
+    "SN": "------------o---",
+    "BD": "--------------o-"
+   }
+  },
+  "bar10": {
+   "lanes": {
+    "SN": "------------o---"
+   }
+  },
+  "bar12": {
+   "lanes": {
+    "SN": "----------o-o---",
+    "BD": "--------------o-"
+   }
+  },
+  "bar20": {
+   "lanes": {
+    "SN": "----o---o-------",
+    "BD": "--o---o-------o-"
+   }
+  },
+  "drive": {
+   "lanes": {
+    "SN": "o-----o-----o---",
+    "BD": "--o-o---o-o---o-"
+   }
+  },
+  "bar28": {
+   "lanes": {
+    "SN": "----o-----o-o---",
+    "BD": "o-o---o-o-----o-"
+   }
+  },
+  "back": {
+   "lanes": {
+    "SN": "----o-------o---",
+    "BD": "o-------o-------"
+   }
+  },
+  "bar42": {
+   "lanes": {
+    "SN": "----o------oo-o-",
+    "BD": "o-o---o-o-------"
+   }
+  },
+  "bar50": {
+   "lanes": {
+    "SN": "----o---o---o---",
+    "BD": "o-o-------o---o-"
+   }
+  },
+  "bar51": {
+   "lanes": {
+    "SN": "----o-------o---",
+    "BD": "o-o---o---o---o-"
+   }
+  },
+  "bar58": {
+   "lanes": {
+    "SN": "------o---o-o---",
+    "BD": "o---o---o-----o-"
+   }
+  },
+  "bar70": {
+   "lanes": {
+    "SN": "--------o-o-o---",
+    "BD": "o---o---------o-"
+   }
+  },
+  "bar84": {
+   "lanes": {
+    "SN": "o-----o-----o-o-",
+    "BD": "--o-o---o-o-----"
+   }
+  },
+  "bar96": {
+   "lanes": {
+    "SN": "o---------------",
+    "BD": "--o-o---o-o---o-"
+   }
+  },
+  "bar97": {
+   "lanes": {
+    "BD": "o---------------"
+   }
+  },
+  "bar102": {
+   "lanes": {
+    "BD": "--------------o-"
+   }
+  },
+  "bar108": {
+   "lanes": {
+    "SN": "------o---------",
+    "BD": "o---------o---o-"
+   }
+  },
+  "bar110": {
+   "lanes": {
+    "SN": "------o-----o---",
+    "BD": "o---------o---o-"
+   }
+  },
+  "bar112": {
+   "lanes": {
+    "SN": "----o---o-o-----",
+    "BD": "------o-------o-"
+   }
+  },
+  "bar120": {
+   "lanes": {
+    "BD": "o---o---o---o---"
+   }
+  },
+  "bar121": {
+   "lanes": {
+    "SN": "o-----o-----o---",
+    "BD": "o---o---o---o---"
+   }
+  },
+  "bar122": {
+   "lanes": {
+    "SN": "o-----o-----o---",
+    "BD": "o---o---o---o-o-"
+   }
+  },
+  "bar123": {
+   "lanes": {
+    "BD": "o-o-o-o-o-o-o-o-"
+   }
+  },
+  "bar124": {
+   "lanes": {
+    "SN": "--------o---o---",
+    "BD": "o-o-o-o-o-o---o-"
+   }
+  },
+  "bar132": {
+   "lanes": {
+    "SN": "----o---o---o---",
+    "BD": "o-----o---o---o-"
+   }
+  },
+  "bar142": {
+   "lanes": {
+    "SN": "o---------------",
+    "BD": "--o-o-----o---o-"
+   }
+  },
+  "bar144": {
+   "lanes": {
+    "SN": "--o-----o-------",
+    "BD": "--------------o-"
+   }
+  },
+  "bar146": {
+   "lanes": {
+    "BD": "---------------o"
+   }
+  },
+  "bar150": {
+   "lanes": {
+    "SN": "--------o-------",
+    "BD": "---------------o"
+   }
+  },
+  "bar152": {
+   "lanes": {
+    "SN": "--------o-------",
+    "BD": "--------------o-"
+   }
+  },
+  "bar160": {
+   "lanes": {
+    "SN": "----------o-----",
+    "BD": "------o-------o-"
+   }
+  },
+  "bar164": {
+   "lanes": {
+    "SN": "------------o---",
+    "BD": "o-------------o-"
+   }
+  },
+  "bar165": {
+   "lanes": {
+    "SN": "------------o---",
+    "BD": "o---o---o---o---"
+   }
+  },
+  "bar166": {
+   "lanes": {
+    "SN": "o-----o---------",
+    "BD": "o---o---o---o-o-"
+   }
+  },
+  "bar174": {
+   "lanes": {
+    "SN": "o---o-----------",
+    "BD": "--o-------o---o-"
+   }
+  }
+ },
+ "sections": [
+  {
+   "id": "i1",
+   "type": "intro",
+   "label": "Intro hits",
+   "dynamic": "mp",
+   "bars": [
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "rest"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar4"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar8"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar10"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar12"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar10"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "rest"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "rest"
+    },
+    {
+     "pattern": "riff"
+    },
+    {
+     "pattern": "bar20"
+    }
+   ],
+   "note": "Draft from audio: kick and snare only. Section names and dynamics are guesses."
+  },
+  {
+   "id": "i2",
+   "type": "intro",
+   "label": "Intro groove",
+   "dynamic": "f",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 7
+    },
+    {
+     "pattern": "bar28"
+    }
+   ]
+  },
+  {
+   "id": "v1",
+   "type": "verse",
+   "label": "Verse 1",
+   "dynamic": "mp",
+   "bars": [
+    {
+     "pattern": "back",
+     "repeat": 8
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "chorus",
+   "label": "Chorus 1",
+   "dynamic": "f",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 2
+    },
+    {
+     "pattern": "riff",
+     "repeat": 3
+    },
+    {
+     "pattern": "bar42"
+    },
+    {
+     "pattern": "riff",
+     "repeat": 7
+    },
+    {
+     "pattern": "bar50"
+    },
+    {
+     "pattern": "bar51"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "intro",
+   "label": "Turnaround",
+   "dynamic": "f",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 6
+    },
+    {
+     "pattern": "bar58"
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "type": "verse",
+   "label": "Verse 2",
+   "dynamic": "mp",
+   "bars": [
+    {
+     "pattern": "back",
+     "repeat": 8
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "prechorus",
+   "label": "Lift",
+   "dynamic": "mf",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 3
+    },
+    {
+     "pattern": "bar70"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "type": "verse",
+   "label": "Verse 3",
+   "dynamic": "mp",
+   "bars": [
+    {
+     "pattern": "back",
+     "repeat": 8
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "chorus",
+   "label": "Chorus 2",
+   "dynamic": "f",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 5
+    },
+    {
+     "pattern": "bar84"
+    },
+    {
+     "pattern": "drive",
+     "repeat": 8
+    },
+    {
+     "pattern": "bar84"
+    },
+    {
+     "pattern": "drive",
+     "repeat": 2
+    },
+    {
+     "pattern": "bar96"
+    }
+   ]
+  },
+  {
+   "id": "bd1",
+   "type": "breakdown",
+   "label": "Breakdown",
+   "dynamic": "p",
+   "bars": [
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "rest",
+     "repeat": 3
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar102"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar102"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "bar108"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "bar110"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "bar112"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "rest",
+     "repeat": 6
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "type": "bridge",
+   "label": "Build",
+   "dynamic": "mf",
+   "bars": [
+    {
+     "pattern": "bar120"
+    },
+    {
+     "pattern": "bar121"
+    },
+    {
+     "pattern": "bar122"
+    },
+    {
+     "pattern": "bar123"
+    },
+    {
+     "pattern": "bar124"
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "type": "verse",
+   "label": "Down section",
+   "dynamic": "mp",
+   "bars": [
+    {
+     "pattern": "back",
+     "repeat": 7
+    },
+    {
+     "pattern": "bar132"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "chorus",
+   "label": "Chorus 3",
+   "dynamic": "f",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 7
+    },
+    {
+     "pattern": "bar84"
+    },
+    {
+     "pattern": "drive"
+    },
+    {
+     "pattern": "bar142"
+    }
+   ]
+  },
+  {
+   "id": "bd2",
+   "type": "breakdown",
+   "label": "Breakdown 2",
+   "dynamic": "p",
+   "bars": [
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar144"
+    },
+    {
+     "pattern": "half"
+    },
+    {
+     "pattern": "bar146"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar146"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar150"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "bar152"
+    },
+    {
+     "pattern": "bar97"
+    },
+    {
+     "pattern": "rest",
+     "repeat": 6
+    },
+    {
+     "pattern": "bar160"
+    },
+    {
+     "pattern": "half",
+     "repeat": 3
+    },
+    {
+     "pattern": "bar164"
+    }
+   ]
+  },
+  {
+   "id": "br2",
+   "type": "bridge",
+   "label": "Final build",
+   "dynamic": "mf",
+   "bars": [
+    {
+     "pattern": "bar165"
+    },
+    {
+     "pattern": "bar166"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "chorus",
+   "label": "Final chorus",
+   "dynamic": "ff",
+   "bars": [
+    {
+     "pattern": "drive",
+     "repeat": 7
+    },
+    {
+     "pattern": "bar174"
+    },
+    {
+     "pattern": "bar97"
+    }
+   ]
+  }
+ ]
+}
