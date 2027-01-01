@@ -1,0 +1,41 @@
+name: Build Android APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip
+        run: |
+          if ls *.zip >/dev/null 2>&1; then
+            unzip -q ./*.zip -d /tmp/u
+            rm -rf /tmp/u/drum-library/.github
+            cp -a /tmp/u/drum-library/. .
+            rm ./*.zip
+            git config user.name github-actions
+            git config user.email github-actions@github.com
+            git add -A
+            git commit -m "Unpack project"
+            git push
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: npm run setup
+      - run: npm run typecheck
+      - run: npx expo prebuild --platform android --no-install
+      - run: ./gradlew assembleRelease
+        working-directory: android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: drum-library-apk
+          path: android/app/build/outputs/apk/release/*.apk
