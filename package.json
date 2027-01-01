@@ -4,7 +4,7 @@
   "private": true,
   "main": "expo-router/entry",
   "scripts": {
-    "setup": "npm install && expo install react react-dom react-native expo-router expo-constants expo-linking expo-status-bar react-native-screens react-native-safe-area-context react-native-svg && expo install typescript @types/react -- --save-dev",
+    "setup": "npm install && expo install react react-dom react-native expo-router expo-constants expo-linking expo-status-bar react-native-screens react-native-safe-area-context react-native-svg react-native-worklets react-native-reanimated react-native-gesture-handler && expo install typescript @types/react -- --save-dev",
     "songs": "node scripts/build-index.mjs",
     "prestart": "npm run songs",
     "start": "expo start",
