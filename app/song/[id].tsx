@@ -14,7 +14,7 @@ export default function SongView() {
   const song = songs.find((s) => s.id === id);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [sticking, setSticking] = useState(true);
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<any>(null);
   const { width } = useWindowDimensions();
   const insets = useSafeAreaInsets();
 
