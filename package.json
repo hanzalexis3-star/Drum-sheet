@@ -1,0 +1,16 @@
+{
+  "name": "drum-library",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "setup": "npm install && expo install react react-native expo-router expo-constants expo-linking expo-status-bar react-native-screens react-native-safe-area-context react-native-svg && expo install typescript @types/react -- --save-dev",
+    "songs": "node scripts/build-index.mjs",
+    "prestart": "npm run songs",
+    "start": "expo start",
+    "typecheck": "npm run songs && tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "^58.0.0"
+  }
+}

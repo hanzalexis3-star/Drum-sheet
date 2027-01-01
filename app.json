@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Drum Library",
+    "slug": "drum-library",
+    "scheme": "drumlibrary",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "android": { "package": "com.drumlibrary.app" },
+    "plugins": ["expo-router"]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-first-groove",
+  "title": "First Groove",
+  "artist": "Demo",
+  "status": "verified",
+  "bpm": 96,
+  "timeSignature": "4/4",
+  "subdivision": 16,
+  "difficulty": { "groove": 1, "speed": 2, "footwork": 1, "stamina": 1 },
+  "tags": ["Rock Backbeat"],
+  "patterns": {
+    "verse": { "lanes": {
+      "HH": "x-x-x-x-x-x-x-x-",
+      "SN": "----o-------o---",
+      "BD": "o-------o-o-----"
+    } },
+    "fill": { "lanes": {
+      "HH": "x-x-x-x---------",
+      "SN": "----o---oooo----",
+      "T1": "------------oo--",
+      "FT": "--------------oo",
+      "BD": "o---------------"
+    }, "sticking": "........RLRLRLRL" },
+    "chorus": { "lanes": {
+      "RD": "X-x-x-x-x-x-x-x-",
+      "SN": "----O-------O---",
+      "BD": "o-----o-o-o-----"
+    } }
+  },
+  "sections": [
+    { "id": "v1", "type": "verse", "label": "Verse", "dynamic": "mf",
+      "note": "Keep the hats even.",
+      "bars": [{ "pattern": "verse", "repeat": 7 }, { "pattern": "fill" }] },
+    { "id": "c1", "type": "chorus", "label": "Chorus", "dynamic": "f",
+      "bars": [{ "pattern": "chorus", "repeat": 8 }] }
+  ]
+}
